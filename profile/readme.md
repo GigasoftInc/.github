@@ -3,18 +3,6 @@
 **The World's Fastest JavaScript, WinUI, WPF, WinForms, and MFC C++ Charting Components.**
 GPU compute shader accelerated. Native ARM64. AI-assisted development. Mission-critical quality since 1993.
 
----
-
-> [!TIP]
-> ### 🚀 Launch Week Promo — 33% Off &nbsp;·&nbsp; ProEssentialsJS released 08/26/26
-> **One time offer, limited time.** Use code **`JS_LAUNCH33_SEPT10`** at checkout for **33% off** a perpetual license — paid once, no subscription, yours for life.
->
-> **Offer ends midnight September 9, 2026.**
->
-> Thank you — every ⭐ star and share helps another engineer find these examples. ➡️ **[Start a no-hassle evaluation](https://gigasoft.com/net-chart-component-wpf-winforms-download)**
-
----
-
 ## New — ProEssentialsJS: The Same Engine, In Your Browser
 
 The thirty-year native C++ engine compiled to **WebAssembly**, with **WebGPU**
