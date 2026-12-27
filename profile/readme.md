@@ -44,8 +44,9 @@ The same engine as a React component. `onInit` sets the chart properties once,
 |------------|--|
 | [**proessentials-js-react-charts**](https://github.com/GigasoftInc/proessentials-js-react-charts) | 3D surface on WebGPU, heatmap, area and candlestick charts sharing React state |
 | [**react-candlestick-chart-trading-signals-proessentials**](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials) | Candlestick chart with Bollinger Bands, RSI, stochastic, trading signals, live popup and cursor |
+| [**react-realtime-heatmap-spectrogram-proessentials**](https://github.com/GigasoftInc/react-realtime-heatmap-spectrogram-proessentials) | Real-time heatmap: live audio spectrogram with microphone, 512,000 cells on WebGPU |
 
-➡️ [Live React Demo](https://gigasoft.com/react-charts-live-demo/) &nbsp;·&nbsp; [Live React Candlestick Demo](https://gigasoft.com/react-candlestick-chart-live-demo/) &nbsp;·&nbsp; [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
+➡️ [Live React Demo](https://gigasoft.com/react-charts-live-demo/) &nbsp;·&nbsp; [Live React Candlestick Demo](https://gigasoft.com/react-candlestick-chart-live-demo/) &nbsp;·&nbsp; [Live React Heatmap Demo](https://gigasoft.com/react-realtime-heatmap-live-demo/) &nbsp;·&nbsp; [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
 
 **Free for commercial use, redistribution included, under USD 250,000 annual
 gross revenue** — no licence key, no activation, no domain lock, no watermark.
