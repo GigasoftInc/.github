@@ -35,6 +35,17 @@ npm install proessentials
 
 ➡️ [proessentials on npm](https://www.npmjs.com/package/proessentials) &nbsp;·&nbsp; [JavaScript Walk-Through](https://gigasoft.com/javascript-chart-walkthrough) &nbsp;·&nbsp; [All 120 Examples](https://gigasoft.com/javascript-chart-examples)
 
+### React — `npm install proessentials-react`
+
+The same engine as a React component. `onInit` sets the chart properties once,
+`onUpdate` runs when a value in `deps` changes.
+
+| Repository | |
+|------------|--|
+| [**proessentials-js-react-charts**](https://github.com/GigasoftInc/proessentials-js-react-charts) | 3D surface on WebGPU, heatmap, area and candlestick charts sharing React state |
+
+➡️ [Live React Demo](https://gigasoft.com/react-charts-live-demo/) &nbsp;·&nbsp; [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
+
 **Free for commercial use, redistribution included, under USD 250,000 annual
 gross revenue** — no licence key, no activation, no domain lock, no watermark.
 
