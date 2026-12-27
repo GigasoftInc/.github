@@ -43,6 +43,7 @@ The same engine as a React component. `onInit` sets the chart properties once,
 | Repository | |
 |------------|--|
 | [**proessentials-js-react-charts**](https://github.com/GigasoftInc/proessentials-js-react-charts) | 3D surface on WebGPU, heatmap, area and candlestick charts sharing React state |
+| [**react-candlestick-chart-trading-signals-proessentials**](https://github.com/GigasoftInc/react-candlestick-chart-trading-signals-proessentials) | Candlestick chart with Bollinger Bands, RSI, stochastic, trading signals, live popup and cursor |
 
 ➡️ [Live React Demo](https://gigasoft.com/react-charts-live-demo/) &nbsp;·&nbsp; [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
 
