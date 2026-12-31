@@ -150,6 +150,14 @@ ProEssentials includes a perpetual license. Pay once. Use forever. Free unlimite
 
 Every demo is a GPU-accelerated ProEssentials chart sample in C#. Clone, build, run. Pick your platform from the links beside each preview — **WinUI 3 on .NET 10**, WPF and WinForms on .NET 8.
 
+### Molecular & Scientific Visualization
+
+Measured molecular structures animated in the browser, with charts that follow the animation and a hit test that names any atom.
+
+| Preview | Demo |
+| --- | --- |
+| <a href="https://github.com/GigasoftInc/react-3d-animation-molecular-modeling-visualization-dna-repair-proessentials"><img src="https://raw.githubusercontent.com/GigasoftInc/react-3d-animation-molecular-modeling-visualization-dna-repair-proessentials/main/docs/React-3D-Animation-DNA-Repair-Molecular-Modeling-ProEssentials.jpg" width="300" alt="react-3d-animation-molecular-modeling-visualization-dna-repair-proessentials"></a> | **3D Animation of DNA Repair**<br>[React](https://github.com/GigasoftInc/react-3d-animation-molecular-modeling-visualization-dna-repair-proessentials)<br>[![Live Demo](https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2ea44f?style=for-the-badge)](https://gigasoft.com/react-3d-animation-dna-repair-live-demo/)<br><br>React and TypeScript. A molecular model of four enzymes repairing one damaged letter of DNA, built from ten measured structures in the Protein Data Bank. Pause the film and point at any atom to name it. Drawn with WebGPU. |
+
 ### Real-Time & High-Performance Charts
 
 GPU compute shader rendering of millions to hundreds of millions of points per update — real-time streaming, oscilloscope, and live data charts for C# .NET applications.
