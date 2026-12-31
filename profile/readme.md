@@ -148,7 +148,7 @@ ProEssentials includes a perpetual license. Pay once. Use forever. Free unlimite
 
 ## Demo Gallery — Browse by Use Case
 
-Every demo is a GPU-accelerated ProEssentials chart sample in C#. Clone, build, run. Pick your platform from the links beside each preview — **WinUI 3 on .NET 10**, WPF and WinForms on .NET 8.
+Every demo is a GPU-accelerated ProEssentials chart sample. Clone, build, run. Pick your platform from the links beside each preview: **WinUI 3 on .NET 10**, WPF and WinForms on .NET 8, React and plain JavaScript in the browser.
 
 ### Molecular & Scientific Visualization
 
